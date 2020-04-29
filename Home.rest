@@ -1,11 +1,11 @@
 Three-amps At Five-volts
 ========================
 
-This site is dedicated to a review of a regulated 5-volt DC power supplies capable of delivering up to 3-amps of current.
+This site is dedicated to a review of regulated 5-volt DC power supplies capable of delivering up to 3-amps of current.
 
-The original motivation for the site is to assess the ability of these system to operate safely in environments where noise immunity and reliability are key aspects of operation.
+The original motivation for the site is to assess the ability of these designs to operate safely in environments where noise immunity and reliability are key aspects of operation.
 
-Technology Readiness Level
+`Technology Readiness Level <https://www.ic.gc.ca/eic/site/080.nsf/eng/00002.html>`_
 --------------------------
 
 *TRL 1*
@@ -15,7 +15,7 @@ Technology Readiness Level
 Measures of Success
 -------------------
 
-The following are measures of success of the design being discussed:
+The following are measures of success of the designs being discussed:
 
 #.  The load is isolated from and protected against surges and transients that may occur on the unregulated input lines.
 #.  The unregulated input voltage may vary anywhere from 5.5-V to 36-V DC.
