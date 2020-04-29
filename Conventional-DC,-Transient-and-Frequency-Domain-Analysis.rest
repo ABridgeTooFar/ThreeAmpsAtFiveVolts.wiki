@@ -1,0 +1,20 @@
+Conventional DC, Transient and Frequency Domain Analysis
+========================================================
+
+Conventional DC, Transient and Frequency Domain Analysis assesses the performance of the circuit from the following perspectives:
+
+#.  [[Inert or Initial State]]
+#.  [[Transient Behavior]]
+#.  [[Steady-state Behavior]]
+#.  [[Impulse Response]]
+#.  [[Frequency Response]]
+
+Many of the vendors and manufacturers of power electronics provide tools for generating circuits that have verifiable traits based on user-input.  The following is a small summary:
+
+*  [[Texas Instruments]]
+
+    The `Texas Instruments Design Center <http://www.ti.com/design-resources/design-tools-simulation.html>`_ provides the WEBENCH tool for building power-supplies to specification.
+
+*  [[Analog Devices]]
+
+    The `Analog Devices Design Center <https://www.analog.com/en/design-center/design-tools-and-calculators/power-management-tools.html>`_ provides the LTpowerCAD tool for building power-supplies to specification.
