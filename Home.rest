@@ -1,6 +1,52 @@
 Three-amps At Five-volts
 ========================
 
-This site is dedicated to a review of 5-volt DC power supplies capable of delivering up to 3-amps of current.
+This site is dedicated to a review of a regulated 5-volt DC power supplies capable of delivering up to 3-amps of current.
 
 The original motivation for the site is to assess the ability of these system to operate safely in environments where noise immunity and reliability are key aspects of operation.
+
+Technology Readiness Level
+--------------------------
+
+*TRL 1*
+
+    The results posted on this site are preliminary and have not yet been verified through background theory, nor have they been implemented or applied in any environment that can validate their fitness for use.
+
+Measures of Success
+-------------------
+
+The following are measures of success of the design being discussed:
+
+#.  The load is isolated from and protected against surges and transients that may occur on the unregulated input lines.
+#.  The unregulated input voltage may vary anywhere from 5.5-V to 36-V DC.
+#.  The maximum current drawn from the unregulated supply is never more than 3-A.
+#.  The power supplied by the 5-V output is limited to 15-W (3-A\@5-V).
+#.  The supplied load can enter a low-power state in which power consumption is kept to a minimum.
+#.  The supplied load does not wake from its low-power state until the regulated voltage and current supply can satisfy minimum values.
+#.  An orderly transition from operating to low-power state is initiated when the unregulated supply does not have sufficient reserves of power.
+#   An abnormal or unexpected variation in the current draw of the supplied load is a fault of the load and it is fair to issue remedial action to protect the faulty components against harm.
+
+
+Block Diagram
+-------------
+
+The block diagram of the system involves the following components:
+
+#.  [[Unregulated Supply Lines]]
+#.  [[Protective Filtering]]
+#.  [[Regulated DC-DC Converter]]
+#.  [[Power-good Circuitry]]
+#.  [[Load Regulation]]
+#.  [[Load]]
+#.  [[Fault Detection]]
+#.  [[Remedial Actions]]
+
+Core Concepts
+-------------
+
+The following core concepts are pre-requisites to discussions in further sections:
+
+#.  [[Voltage]]
+#.  [[Current]]
+#.  [[Power]]
+
