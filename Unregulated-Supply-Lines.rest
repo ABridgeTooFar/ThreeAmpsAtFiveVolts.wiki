@@ -1,0 +1,4 @@
+Unregulated Supply Lines
+========================
+
+The supply lines connect the circuit to a source of highly available power.  Examples include batteries or the rectified output of a transformer-based AC-DC converter.
