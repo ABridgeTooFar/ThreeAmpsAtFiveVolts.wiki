@@ -34,7 +34,7 @@ The block diagram of the system involves the following components:
 
 #.  [[Unregulated Supply Lines]]
 #.  [[Protective Filtering]]
-#.  [[Regulated DC-DC Converter]]
+#.  [[Regulated DC to DC Converter]]
 #.  [[Power-good Circuitry]]
 #.  [[Load Regulation]]
 #.  [[Load]]
