@@ -44,9 +44,36 @@ The block diagram of the system involves the following components:
 Core Concepts
 -------------
 
-The following core concepts are pre-requisites to discussions in further sections:
+The following core concepts are prerequisites to discussions in further sections:
 
 #.  [[Voltage]]
 #.  [[Current]]
 #.  [[Power]]
 
+Theory of Operation
+-------------------
+
+The following sections outline the theory of operation behind the core components of the design:
+
+#.  [[Voltage Conversion]]
+#.  [[Surge Suppression]]
+#.  [[Power Conditioning]]
+#.  [[Fuses and Relays]]
+#.  [[Load Regulation]]
+
+Verification
+------------
+
+The following tools provide a means to model and numerically verify important properties of the design:
+
+#.  [[Conventional DC, Transient and Frequency Domain Analysis]] 
+
+
+Validation
+----------
+
+The following list shows a number of readily available reference designs supplied by various power electronics manufacturers:
+
+#. [[TPS5430EVM-173]]
+
+This `reference design from Texas Instruments <https://www.ti.com/tool/TPS5430EVM-173>`_ is validated for an unregulated input voltages from 9-V to 36-V  
