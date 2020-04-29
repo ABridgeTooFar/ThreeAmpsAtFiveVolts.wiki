@@ -1,0 +1,6 @@
+Three-amps At Five-volts
+========================
+
+This site is dedicated to a review of 5-volt DC power supplies capable of delivering up to 3-amps of current.
+
+The original motivation for the site is to assess the ability of these system to operate safely in environments where noise immunity and reliability are key aspects of operation.
