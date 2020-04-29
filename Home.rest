@@ -24,7 +24,7 @@ The following are measures of success of the designs being discussed:
 #.  The supplied load can enter a low-power state in which power consumption is kept to a minimum.
 #.  The supplied load does not wake from its low-power state until the regulated voltage and current supply can satisfy minimum values.
 #.  An orderly transition from operating to low-power state is initiated when the unregulated supply does not have sufficient reserves of power.
-#   An abnormal or unexpected variation in the current draw of the supplied load is a fault of the load and it is fair to issue remedial action to protect the faulty components against harm.
+#.  An abnormal or unexpected variation in the current draw of the supplied load is a fault of the load and it is fair to issue remedial action to protect the faulty components against harm.
 
 
 Block Diagram
