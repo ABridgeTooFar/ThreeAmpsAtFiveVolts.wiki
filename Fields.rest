@@ -5,7 +5,7 @@ Fundamental particles of matter are defined by three properties:
 
 #.  gravitational mass, represented by |mass| 
 #.  electrical charge, represented by |charge|
-#.  magnetic potential, represented by a vector **A** and a scalar |varphi|
+#.  magnetic potential, represented by a vector **A** and a scalar |varphi|, and depends on the particles relative velocity |velocity|
 
 For each of the above properties, there exists an equation that defines the strength of physical force felt by other particles of matter in the vicinity.  This force is the product of the field produced by the first particle's mass |mass|, charge |charge|, and velocity |velocity|, and the properties of its neighbour. We use the primed version of mass |MASS|, charge |CHARGE|, and velocity |VELOCITY| to refer to the neighbour's properties. 
 
