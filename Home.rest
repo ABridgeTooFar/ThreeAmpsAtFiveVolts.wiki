@@ -46,6 +46,8 @@ Core Concepts
 
 The following core concepts are prerequisites to discussions in further sections:
 
+#.  [[Particles]]
+#.  [[Fields]]
 #.  [[Voltage]]
 #.  [[Current]]
 #.  [[Power]]
