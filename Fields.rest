@@ -1,0 +1,25 @@
+Fields
+======
+
+Fundamental particles of matter are defined by three properties:
+
+#.  gravitational mass, represented by |mass| 
+#.  electrical charge, represented by |charge|
+#.  magnetic potential, represented by a vector **A** and a scalar |varphi|
+
+For each of the above properties, there exists an equation that defines the strength of physical force felt by other particles of matter in the vicinity.  This force is the product of the field produced by the first particle's mass |mass|, charge |charge|, and velocity |velocity|, and the properties of its neighbour. We use the primed version of mass |MASS|, charge |CHARGE|, and velocity |VELOCITY| to refer to the neighbour's properties. 
+
+.. |mass| image:: https://chart.apis.google.com/chart?cht=tx&chl=\mathbf{m}
+
+.. |charge| image:: https://chart.apis.google.com/chart?cht=tx&chl=\mathbf{q}
+
+.. |velocity| image:: https://chart.apis.google.com/chart?cht=tx&chl=\mathbf{v}
+
+.. |varphi| image:: https://chart.apis.google.com/chart?cht=tx&chl=\mathbf{\varphi}
+
+.. |MASS| image:: https://chart.apis.google.com/chart?cht=tx&chl=\mathbf{m^\prime}
+
+.. |CHARGE| image:: https://chart.apis.google.com/chart?cht=tx&chl=\mathbf{q^\prime}
+
+.. |VELOCITY| image:: https://chart.apis.google.com/chart?cht=tx&chl=\mathbf{v^\prime}
+
