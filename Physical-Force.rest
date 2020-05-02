@@ -13,12 +13,21 @@ Rearranging the above formula to solve for the resting mass yields:
 
 |mass|
 
-This alters Newton's definition of force, as seen by an observer travelling at a relative speed of v, to be the rate of change of relativistic momentum, as expressed by:
+The final form uses the relationship that defines the square of the spped of light as the inverse of the product of electric permitivity and magnetic permeability. 
+
+Newton's definition of force holds in relativistic theory only if it is more strictly defined to be the rate of change of relativistic momentum as seen by an observer travelling at a relative speed of v. This is as expressed by:
 
 |force|
 
+
+The above equation is helpful from a conceptual viewpoint because it relates force to the electrical, magnetic and time-varying position of and object, and includes not only the energy that defines and maintains the physical integrity of the particle(s) but also the speed of waves moving through free space.
+
+When talking about electric charge and current, this representation of force is insightful since the work done by electric fields is the same per unit charge whether the mass is as large as a planet or as small as an electron.  No work can be performed by an electric force on a mass of 0 charge.  This alters the notion of current.  
+
+Because a moving charge generates magnetic force, the physics of electricty is complicated.  The interactions make it much more likely that electrical energy is transmitted in waves.  In wave transmission, the individual disturbances of particles allow energy to travel without permanently displacing the particle.  The energy moves from one particle to the next irrespective of the mass of the particle. If the energy is not propogated onward, it is either reflected or absorbed.
+
 .. |emeq| image:: https://chart.apis.google.com/chart?cht=tx&chl=E^2=(pc)^{2}%2b(m_0 c^2)^2
 
-.. |mass| image:: https://chart.apis.google.com/chart?cht=tx&chl=m_0=\frac{\sqrt{\frac{E^2}{c^2}-p^2}}{c}
+.. |mass| image:: https://chart.apis.google.com/chart?cht=tx&chl=m_0 =\frac{\sqrt{\frac{E^2}{c^2}-p^2}}{c} =\frac{\sqrt{\mu{}\epsilon{}E^2-p^2}}{c}
 
-.. |force| image:: https://chart.apis.google.com/chart?cht=tx&chl=F={\Large\frac{d}{dt}}\left(\frac{c}{\sqrt{c^2-v^2}}m_0 v\right)= {\Large\frac{d}{dt}}\left(\frac{\sqrt{E^2-(pc)^2}}{\sqrt{c^4-(vc)^2}}v\right)
+.. |force| image:: https://chart.apis.google.com/chart?cht=tx&chl=F={\Large\frac{d}{dt}}\left(\frac{c}{\sqrt{c^2-v^2}}m_0 v\right)= {\Large\frac{d}{dt}}\left(\frac{\sqrt{\mu{}\epsilon{}E^2-p^2}}{\sqrt{c^2-v^2}}v\right)
