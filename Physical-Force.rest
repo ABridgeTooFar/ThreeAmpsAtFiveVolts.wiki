@@ -3,17 +3,22 @@ Physical Force
 
 The sense of touch and balance in humans provides an instinctive understanding of the concept of force.  Sir Isaac Newton contributed a mathematical model that quantifies the definition in terms of classical physics.  Key to understanding the concept is the notion that the natural state of a mass is to stay in motion at a constant speed (or at rest if that speed is 0).  Speed can only be changed in response to a force, and every force has an equal and opposite reaction that conserves the energy of the system.
 
-In the classical sense, physical force is defined as the rate of change of speed multiplied by the mass of the object.  Einstein's theory of relativity altered the notion of mass however.  In the new theory, mass is a measure of the energy reserve required to sustain the existence of a compound or particle as something separate than an electro-magnetic wave.  This energy reserve reduces the closer an object resembles a wave; that is, the closer the speed of the object approaches the speed of light.
+In the classical sense, physical force is defined as the rate of change of speed multiplied by the mass of the object.  Einstein's theory of relativity altered the notion of mass however.  In the new theory, mass is a measure of the energy reserve required to sustain the existence of a compound or particle as a directive entity separate than an electro-magnetic wave.  
 
-The formula for defining mass in this new equation is:
+The formula for defining mass in this new equation is derived from `Einstein's relativistic energy-momentum equation <https://en.wikipedia.org/wiki/Energy%E2%80%93momentum_relation>`__:
+
+|emeq|
+
+Rearranging the above formula to solve for the resting mass yields:
 
 |mass|
 
-This alters Newton's definition of force in the following manner:
+This alters Newton's definition of force, as seen by an observer travelling at a relative speed of v, to be the rate of change of relativistic momentum, as expressed by:
 
 |force|
 
+.. |emeq| image:: https://chart.apis.google.com/chart?cht=tx&chl=E^2=(pc)^{2}%2b(m_0 c^2)^2
 
-.. |mass| replace:: `mass <https://en.wikipedia.org/wiki/Mass_in_special_relativity>`__
+.. |mass| image:: https://chart.apis.google.com/chart?cht=tx&chl=m_0=\frac{\sqrt{\frac{E^2}{c^2}-p^2}}{c}
 
-.. |force| replace:: `force <https://en.wikipedia.org/wiki/Mass_in_special_relativity>`__
+.. |force| image:: https://chart.apis.google.com/chart?cht=tx&chl=F={\Large\frac{d}{dt}}\left(\frac{c}{\sqrt{c^2-v^2}}m_0 v\right)
