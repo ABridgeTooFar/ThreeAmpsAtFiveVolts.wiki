@@ -21,4 +21,4 @@ This alters Newton's definition of force, as seen by an observer travelling at a
 
 .. |mass| image:: https://chart.apis.google.com/chart?cht=tx&chl=m_0=\frac{\sqrt{\frac{E^2}{c^2}-p^2}}{c}
 
-.. |force| image:: https://chart.apis.google.com/chart?cht=tx&chl=F={\Large\frac{d}{dt}}\left(\frac{c}{\sqrt{c^2-v^2}}m_0 v\right)
+.. |force| image:: https://chart.apis.google.com/chart?cht=tx&chl=F={\Large\frac{d}{dt}}\left(\frac{c}{\sqrt{c^2-v^2}}m_0 v\right)= {\Large\frac{d}{dt}}\left(\frac{\sqrt{E^2-(pc)^2}}{\sqrt{c^4-(vc)^2}}v\right)
