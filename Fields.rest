@@ -1,3 +1,6 @@
+*This site presents a cursory refresher of some of the fundamentals of field theory as it pertains to electric circuits and power-supplies.  A similar treatment of the material can be found in further detail at*
+|KhanAcademy|
+
 Fields
 ======
 
@@ -13,7 +16,7 @@ The force due to the electrical charge is calculated using `Coulomb's Law <https
 
    |Coulomb's Law|
 
-where |ke| and r is the radius separating the particles.
+where |e0| is the permittivity of free space and r is the radius separating the particles.
 
 Given a particle with known properties, fields can be used to describe the force experienced by any neighbour that comes near.  This is useful since it separates the known properties from the unknowns.  The unknown is the electric charge |CHARGE| of the neighbour.  All other values are known and determined by the first particle.
 
@@ -22,6 +25,8 @@ We can precompute the known quantities for all distances from the first particle
 In spherical coordinates, the electric field of a particle located at the origin of a chart is computed as:
 
    |Electric Field|
+
+.. |KhanAcademy| replace:: `Khan Academy <https://www.khanacademy.org/science/electrical-engineering/ee-electrostatics/ee-fields-potential-voltage/a/ee-electric-potential-voltage>`__
 
 .. |mass| image:: https://chart.apis.google.com/chart?cht=tx&chl=\mathbf{m}
 
@@ -37,8 +42,8 @@ In spherical coordinates, the electric field of a particle located at the origin
 
 .. |VELOCITY| image:: https://chart.apis.google.com/chart?cht=tx&chl=\mathbf{v^\prime}
 
-.. |Coulomb's Law| image:: https://chart.apis.google.com/chart?cht=tx&chl=F=k_{e}{\frac{q}{2 r^{2}}} q^\prime
+.. |Coulomb's Law| image:: https://chart.apis.google.com/chart?cht=tx&chl=F=\frac{1}{4\pi\epsilon_0}{\frac{q}{r^{2}}} q^\prime
 
-.. |ke| image:: https://chart.apis.google.com/chart?cht=tx&chl=k_{e}=9 \times 10^9 N m^2 / C^2
+.. |e0| image:: https://chart.apis.google.com/chart?cht=tx&chl=\epsilon_0=8.854 \times 10^{-12} {\tiny\frac{C^2}{N m^2}} 
 
-.. |Electric Field| image:: https://chart.apis.google.com/chart?cht=tx&chl=\vec{E_f}=k_{e}{\frac{q}{2 r^{2}}} \hat{r}
+.. |Electric Field| image:: https://chart.apis.google.com/chart?cht=tx&chl=\vec{E_f}=\frac{1}{4\pi\epsilon_0}\frac{q}{ r^2}} \hat{r}
