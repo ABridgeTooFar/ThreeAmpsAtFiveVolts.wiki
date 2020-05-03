@@ -1,0 +1,6 @@
+Power
+=====
+
+Power is the rate of doing work.  In an electic circuit, power is the product of the voltage V (work done per unit charge by an electric field), and the amount of current I (charge delivered per second).
+
+**P=VI**
