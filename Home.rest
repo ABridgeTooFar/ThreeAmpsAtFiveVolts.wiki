@@ -61,6 +61,7 @@ The following sections outline the theory of operation behind the core component
 #.  [[Surge Suppression]]
 #.  [[Power Conditioning]]
 #.  [[Fuses and Relays]]
+
 Verification
 ------------
 
