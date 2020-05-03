@@ -20,7 +20,7 @@ Newton's definition of force holds in relativistic theory only if it is more str
 |force|
 
 
-The above equation is helpful from a conceptual viewpoint because it relates force to the electrical, magnetic and time-varying distance of an object, and includes not only the energy that defines and maintains the physical integrity of the particle(s) but also the speed of waves moving through free space.
+The above equation is helpful from a conceptual viewpoint because it relates force to the electrical, magnetic and time-varying distance of an object, and includes not only the energy that defines and maintains the physical integrity of the particle(s) but also the speed of waves moving through free space. Instead of having to imagine equal and opposite reactions in terms of masses moving in opposite directions, we can think of oscillations of charged particles in phases of compression and expansion.
 
 When talking about electric charge and current, this representation of force is insightful since the work done by electric fields is the same per unit charge whether the mass is as large as a planet or as small as an electron.  No work can be performed by an electric force on a mass of 0 charge.  This alters the notion of current as the motion of massive electrons.  
 
