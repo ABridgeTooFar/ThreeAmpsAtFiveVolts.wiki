@@ -1,0 +1,7 @@
+Current
+=======
+
+Current is the rate at which charge moves through an electric circuit.
+
+Unlike voltage, which measures the amount of work done on a single unit charge by the electric field inside a power supply, current measures how much charge actually moves from one terminal to another in a single second.
+
