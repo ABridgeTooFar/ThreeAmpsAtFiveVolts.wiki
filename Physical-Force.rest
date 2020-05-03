@@ -5,7 +5,7 @@ The sense of touch and balance in humans provides an instinctive understanding o
 
 In the classical sense, physical force is defined as the rate of change of speed multiplied by the mass of the object.  Einstein's theory of relativity altered the notion of mass however.  In the new theory, mass is a measure of the energy reserve required to sustain the existence of a compound or particle as a directive entity separate than an electro-magnetic wave.  
 
-The formula for defining mass in this new equation is derived from `Einstein's relativistic energy-momentum equation <https://en.wikipedia.org/wiki/Energy%E2%80%93momentum_relation>`__:
+The formula for defining mass in this new equation is derived from `Einstein's relativistic energy-momentum equation <https://en.wikipedia.org/wiki/Energy%E2%80%93momentum_relation>`__ where **p** represents the total momentum of the frame of reference:
 
 |emeq|
 
