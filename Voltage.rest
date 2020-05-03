@@ -1,0 +1,4 @@
+Voltage
+=======
+
+Voltage is a measure of the difference in electrical energy potential at different points in a circuit.
