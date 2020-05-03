@@ -1,0 +1,4 @@
+Remedial Actions
+================
+
+Proper remedial action in a circuit requires establishing a contract with the load, classifying and rating the severity of possible faults, and developing a strategy which initiates a measured response when a fault is perceived.
