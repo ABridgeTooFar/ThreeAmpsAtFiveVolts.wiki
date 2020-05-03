@@ -1,0 +1,4 @@
+Power Good Circuitry
+====================
+
+Power Good Circuitry ensures a clean reset and an orderly shutdown by generating logic outputs that report on the health of various regulated and unregulated voltages.
