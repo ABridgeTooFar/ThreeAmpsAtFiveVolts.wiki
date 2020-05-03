@@ -1,4 +1,9 @@
 Voltage
 =======
 
-Voltage is a measure of the difference in electrical energy potential at different points in a circuit.
+Voltage is the per-unit difference in electrical energy potential between points in a circuit.
+
+Since an electric field exerts a force on a charged particle, the particle should accelerate in the direction of the force.  However, a moving charge generates a magnetic force at right angles to the direction of motion.  This force acts on the particles causing them to rotate away from the path of the moving charge.  Add to this further that gravitational forces are in play as well, and the idea of tracing the path of the charge becomes quite uncertain, especially without knowing initial conditions.
+
+Fortunately, because the electric and magnetic fields are always produced at right-angles to each other, they cannot negate each other's force and they can be treated independently in 3D space.  If we want to know the contribution of a force to a masses increase or decrease in speed, we need only consider how much work was accomplished by the force in the direction of its vector.  Since electric force acts along the direction joining the two particles, what matters in electricity is how much progress the force accomplishes in reducing or increasing the distance between the particles.
+
