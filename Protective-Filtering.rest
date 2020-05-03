@@ -1,0 +1,6 @@
+Protective Circuitry
+====================
+
+Power supply lines travel great distances and are exposed to strong fields of RF energy, lightning and electrical surges, dropouts, shorts and other hazards that can threaten the safety of equipment connected to it and the equipment's operator.
+
+A number of EMI filters, RF chokes, surge suppressors, fuses, and battery-bounce components can protect and improve the reliability of the internal circuitry.
