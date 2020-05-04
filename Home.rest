@@ -59,7 +59,6 @@ The following sections outline the theory of operation behind the core component
 
 #.  [[Voltage Conversion]]
 #.  [[Surge Suppression]]
-#.  [[Power Conditioning]]
 #.  [[Fuses and Relays]]
 
 Verification
