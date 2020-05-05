@@ -10,7 +10,7 @@ The original motivation for the site is to assess the ability of these designs t
 
 *TRL 1*
 
-    The results posted on this site are preliminary and have not yet been verified through background theory, nor have they been implemented or applied in any environment that can validate their fitness for use.
+    The results posted on this site are preliminary and have not yet been verified through background theory, nor have they been implemented or applied in any environment that can validate their fitness for use.  Details of the design are limited to this [[Paper Study Of A 5-Volt Power Supply Delivering up to 3 Amps of Current]]
 
 Measures of Success
 -------------------
