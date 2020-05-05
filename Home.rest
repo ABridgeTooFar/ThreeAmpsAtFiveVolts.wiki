@@ -76,4 +76,4 @@ The following list shows a number of readily available reference designs supplie
 
 #. [[TPS5430EVM-173]]
 
-This `reference design from Texas Instruments <https://www.ti.com/tool/TPS5430EVM-173>`_ is validated for an unregulated input voltages from 9-V to 36-V  
+This `reference design from Texas Instruments <https://www.ti.com/tool/TPS5430EVM-173>`_ has two variants: the first based on the the other based on the TPS5430DDA is validated for an unregulated input voltages from 10-V to 35-V; the other based on the TPS5431DDA is rated for input voltages from 9-V to 21-V
