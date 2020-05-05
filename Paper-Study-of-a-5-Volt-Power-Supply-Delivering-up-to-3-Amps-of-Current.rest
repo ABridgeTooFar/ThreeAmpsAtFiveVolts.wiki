@@ -1,4 +1,4 @@
-Paper Study Of A 5 Volt Power Supply Delivering up to 3 Amps of Current
+Paper Study of a 5 Volt Power Supply Delivering up to 3 Amps of Current
 =======================================================================
 
 Work in Progress... early draft
