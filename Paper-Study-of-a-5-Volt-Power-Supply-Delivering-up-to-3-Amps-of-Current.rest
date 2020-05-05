@@ -2,3 +2,8 @@ Paper Study of a 5 Volt Power Supply Delivering up to 3 Amps of Current
 =======================================================================
 
 Work in Progress... early draft
+
+[[TI LM7366 Design Candidate]]
+==============================
+
+The first design considered is based on the Texas Instruments LM73606. 
