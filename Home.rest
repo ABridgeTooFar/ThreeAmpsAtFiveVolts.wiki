@@ -5,7 +5,7 @@ This site is dedicated to a review of regulated 5-volt DC power supplies capable
 
 The original motivation for the site is to assess the ability of these designs to operate safely in environments where noise immunity and reliability are key aspects of operation.
 
-`Technology Readiness Level <https://www.ic.gc.ca/eic/site/080.nsf/eng/00002.html>`_
+[[Integration Readiness Level]]
 --------------------------
 
 *TRL 1*
