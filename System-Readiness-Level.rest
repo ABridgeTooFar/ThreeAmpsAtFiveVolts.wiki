@@ -12,7 +12,7 @@ The concept of system readiness level refers to the ability to deploy a technolo
 #. Manufacturing Readiness Level (MRL)
     MRL measures the speed at which a component can be produced in quantity to a required standard
  
-While the SRL of a product can be quantitatively arrived at, for the purposes of this site a qualitative rating is used.  The qualitative rating are inspired by examples developed by Sean Ross, and involve two ratings: one on the developmental stage of the technology and the other on the status of interfaces of the technology.
+While the SRL of a product can be quantitatively arrived at, for the purposes of this site a qualitative score is used.  The qualitative score is inspired by examples developed by Sean Ross, and involve two ratings: one on the developmental stage of the technology and the other on the status of interfaces of the technology.
 
 -  Developmental Stage Rating
     *  "Early Technology"
