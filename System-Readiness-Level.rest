@@ -1,5 +1,5 @@
 |SRL|
-===========================
+=====
 
 |SRL| (SRL) is an application of ideas originally proposed by `Brian J. Sauser <https://onlinelibrary.wiley.com/doi/abs/10.1002/j.2334-5837.2009.tb00953.x>`__ as an improvement to `Technology Readiness Level (TRL) <https://www.ic.gc.ca/eic/site/080.nsf/eng/00002.html>`__.
 
@@ -12,32 +12,32 @@ The concept of system readiness level refers to the ability to deploy a technolo
 #. Manufacturing Readiness Level (MRL)
     MRL measures the speed at which a component can be produced in quantity to a required standard
  
-While the SRL of a product can be quantitatively arrived at, for the purposes of this site a qualitative rating is used.  The qualitative rating consists of a value of 1.3, 2.19, 2.33 and 6.0 based on examples developed by Sean Ross:
+While the SRL of a product can be quantitatively arrived at, for the purposes of this site a qualitative rating is used.  The qualitative rating are inspired by examples developed by Sean Ross, and involve two ratings: one on the developmental stage of the technology and the other on the status of interfaces of the technology.
 
-*. "Early Technology"
-    This rating indicates that the technology is not mature and proven, and supply beyond single quantities will be an issue. 
+-  Developmental Stage Rating
+    *  "Early Technology"
+        This rating indicates that the technology is not mature and proven, and supply beyond single quantities will be an issue. 
 
-*. "Reference Design"
-    This indicated that a gold-standard for the technology exists against which experts in the field can test new implementations for adherence with design principles. The technology is likely fit for use in its intended application but supply is only available in small quantities.  
+    *  "Reference Design"
+        This indicated that a gold-standard for the technology exists against which experts in the field can test new implementations for adherence with design principles. The technology is likely fit for use in its intended application but supply is only available in small quantities.  
 
-*. "Mid-level Technology"
-    This rating indicates that the a supply of the technology in reasonable quantities is available and the technology has been identified as fit for use in a scenario beyond its original application.
+    *  "Mid-level Technology"
+        This rating indicates that the a supply of the technology in reasonable quantities is available and the technology has been identified as fit for use in a scenario beyond its original application.
 
-*. "Advanced Technology"
-    This rating indicates that the technology exists abundantly for now, but its theory of operation is based on older ideas and may be nearing obsolescence.
+    *  "Advanced Technology"
+        This rating indicates that the technology exists abundantly for now, but its theory of operation is based on older ideas and may be nearing obsolescence.
 
-*. "Many Lagging Interfaces"
-    This rating indicates that the samples of the technology are not testable and while the technology may be fit for a small number of applications, much work is needed to use it in novel environments.
+-  Status of Interfaces
+    *  "Many Lagging Interfaces"
+        This rating indicates that the samples of the technology are not testable and while the technology may be fit for a small number of applications, much work is needed to use it in novel environments.
 
-*. "Some Lagging Interfaces"
-    This rating indicates that specialized technicians are likely required for installation and trained operators will be needed to oversee frequent maintenance procedures.
+    *  "Some Lagging Interfaces"
+        This rating indicates that specialized technicians are likely required for installation and trained operators will be needed to oversee frequent maintenance procedures.
 
-*. "Adequate Interfaces" 
-     This rating indicates that the technology can be considered functionally equivalent to any other solution with a similar "black box" model when used in a system that does not inadvertently rely on "fringe-benefits" of one or more of its components
+    *  "Adequate Interfaces" 
+         This rating indicates that the technology can be considered functionally equivalent to any other solution with a similar "black box" model when used in a system that does not inadvertently rely on "fringe-benefits" of one or more of its components
 
-*. "Fail-safe Interfaces"
-    This rating indicates that redundant or alternate technologies exist that can replace the component in the field, albeit possibly in a limited short-term capacity.
+    *  "Fail-safe Interfaces"
+        This rating indicates that redundant or alternate technologies exist that can replace the component in the field, albeit possibly in a limited and short-term capacity.
 
-
-
-.. |SRL| replace:: `System Readiness Level <https://apps.dtic.mil/dtic/tr/fulltext/u2/1015756.pdf`__
+.. |SRL| replace:: `System Readiness Level <https://apps.dtic.mil/dtic/tr/fulltext/u2/1015756.pdf>`__
