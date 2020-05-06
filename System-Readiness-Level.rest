@@ -19,7 +19,7 @@ While the SRL of a product can be quantitatively arrived at, for the purposes of
         This rating indicates that the technology is not mature and proven, and supply beyond single quantities will be an issue. 
 
     *  "Reference Design"
-        This indicated that a gold-standard for the technology exists against which experts in the field can test new implementations for adherence with design principles. The technology is likely fit for use in its intended application but supply is only available in small quantities.  
+        This indicates that a gold-standard for the technology exists against which experts in the field can test new implementations for adherence with design principles. The technology is likely fit for use in its intended application but supply is only available in small quantities.  
 
     *  "Mid-level Technology"
         This rating indicates that the a supply of the technology in reasonable quantities is available and the technology has been identified as fit for use in a scenario beyond its original application.
