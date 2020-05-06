@@ -5,10 +5,10 @@ This site is dedicated to a review of regulated 5-volt DC power supplies capable
 
 The original motivation for the site is to assess the ability of these designs to operate safely in environments where noise immunity and reliability are key aspects of operation.
 
-[[Integration Readiness Level]]
+[[System Readiness Level]]
 --------------------------
 
-*TRL 1*
+*Reference Design, Some Lagging Interfaces*
 
     The results posted on this site are preliminary and have not yet been verified through background theory, nor have they been implemented or applied in any environment that can validate their fitness for use.  Details of the design are limited to this [[Paper Study of a 5-Volt Power Supply Delivering up to 3 Amps of Current]]
 
