@@ -6,7 +6,7 @@
 The concept of system readiness level refers to the ability to deploy a technological solution as it evolves from initial ideation to its eventual obsolescence.  It is a combination of:
 
 #. Technology Readiness Level (TRL)
-    TRL measures the success of a scientific principle being repeated and reliably applied in a manner that is explained by its theory of operation
+    TRL measures the success of a scientific principle being repeatedly and reliably applied in a manner that is explained by its theory of operation
 #. Integration Readiness Level (IRL)
     IRL measures the adherence of a component to a fault-tolerant black-box model inside a system which relies on it for continued operation
 #. Manufacturing Readiness Level (MRL)
