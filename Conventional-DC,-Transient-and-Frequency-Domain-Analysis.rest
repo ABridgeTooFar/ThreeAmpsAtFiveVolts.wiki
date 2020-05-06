@@ -18,3 +18,11 @@ Many of the vendors and manufacturers of power electronics provide tools for gen
 *  [[Analog Devices]]
 
     The `Analog Devices Design Center <https://www.analog.com/en/design-center/design-tools-and-calculators/power-management-tools.html>`_ provides the LTpowerCAD tool for building power-supplies to specification.
+
+*  [[STMicro]]
+
+    The `STMicro eDesignSuite <https://www.st.com/content/st_com/en/support/resources/edesign.html>`_ includes configurators and tools for main current and voltage simulations, efficiency curves, Bode stability and power-loss data, and fully interactive transformer design.
+
+*  [[Power Integrations]]
+
+    Power Integrations offers `PI Expert Online <https://piexpertonline.power.com/help/piexpert/en/topics/getting_started.htm>`__ for its line of power management ICs.
