@@ -7,3 +7,8 @@ Work in Progress... early draft
 ==============================
 
 The first design considered is based on the Texas Instruments LM73606. 
+
+[[STMicro L6983C50QTR Design Candidate]]
+==============================
+
+An alternate design for comparison based on the STMicro L6983C50QTR. 
