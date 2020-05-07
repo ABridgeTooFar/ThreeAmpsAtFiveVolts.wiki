@@ -80,4 +80,4 @@ This `reference design from Texas Instruments <https://www.ti.com/tool/TPS5430EV
 
 #. [[STEVAL-ISA208V1]]
 
-This `reference design from STMicro <https://www.st.com/content/st_com/en/products/evaluation-tools/solution-evaluation-tools/psu-and-converter-solution-eval-boards/steval-isa208v1.html>`__ is available in two variants: a low-noise model and a low-consumption model.  At time of publishing, it is unclear whether the design is validated at 5-V or 3.3-V.
+This `reference design from STMicro <https://www.st.com/content/st_com/en/products/evaluation-tools/solution-evaluation-tools/psu-and-converter-solution-eval-boards/steval-isa208v1.html>`__ is available in two variants: a low-noise model and a low-consumption model.  It is rated for input voltages from Vout to 38V.  At time of publishing, it is unclear whether the design is validated for Vout=5-V or Vout=3.3-V.
