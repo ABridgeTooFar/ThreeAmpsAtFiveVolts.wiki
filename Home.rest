@@ -1,7 +1,7 @@
 Three-amps At Five-volts
 ========================
 
-This site is dedicated to a review of regulated 5-volt DC power supplies capable of delivering up to 3-amps of current.
+This site is dedicated to a review of regulated 5-volt DC power supplies capable of delivering up to 3-amps of current.  This power specification is similar to that delivered by the `USB Type-C standard <https://www.usb.org/documents>`__.
 
 The original motivation for the site is to assess the ability of these designs to operate safely in environments where noise immunity and reliability are key aspects of operation.
 
