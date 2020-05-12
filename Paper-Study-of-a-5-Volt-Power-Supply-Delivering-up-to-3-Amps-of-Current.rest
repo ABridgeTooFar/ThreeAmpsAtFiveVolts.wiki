@@ -12,3 +12,7 @@ The first design considered is based on the Texas Instruments LM73606.
 ==============================
 
 An alternate design for comparison based on the STMicro L6983C50QTR. 
+
+[[Infineon TLS41255VBOARDTOBO1 Design Candidate]]
+
+A contender based on the Infineon  OPTIREG™ Switcher TLS4125x family.
